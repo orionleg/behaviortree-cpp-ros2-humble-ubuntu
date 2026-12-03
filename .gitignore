@@ -1,0 +1,42 @@
+# ROS 2 / colcon outputs
+build/
+build_*/
+install/
+install_*/
+log/
+logs/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+
+# Developer state and credentials
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.vscode/
+.idea/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local captures, archives and binaries
+*.bag
+*.db3
+*.mcap
+*.pcd
+*.lvx
+*.lvx2
+*.log
+*.zip
+*.7z
+*.tar
+*.tar.*
+*.tgz
+*.so
+*.so.*
+*.o
+*.a
